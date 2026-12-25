@@ -48,12 +48,13 @@ At INESC TEC, I co-founded:
 
 I have supervised numerous MSc and PhD students and regularly collaborate with academic institutions, hospitals, and industrial partners on national and international research projects.
 
+<!--
 ### Prospective Students
 
 I welcome inquiries from prospective PhD students and postdoctoral researchers interested in artificial intelligence, computer vision, medical imaging, trustworthy machine learning, explainable AI, and healthcare applications.
 
 Learn [here](https://study-research.pt/) why Portugal is an excellent destination for advanced studies and research.
-
+-->
 
 ---
 
